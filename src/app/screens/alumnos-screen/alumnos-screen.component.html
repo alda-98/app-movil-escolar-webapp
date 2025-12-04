@@ -31,9 +31,9 @@
             <div class="mat-elevation-z8">
               <table mat-table [dataSource]="dataSource" matSort style="min-width: 1200px; width: 100%;">
                 <!-- 1era columna - Con sorting -->
-                <ng-container matColumnDef="matricula">
+                <ng-container matColumnDef="id_alumno">
                     <th mat-header-cell *matHeaderCellDef mat-sort-header> Matrícula </th>
-                    <td mat-cell *matCellDef="let element"> {{element.matricula}} </td>
+                    <td mat-cell *matCellDef="let element"> {{element.id_alumno}} </td>
                 </ng-container>
 
                 <!-- 2da columna - Nombre con sorting -->

@@ -20,7 +20,7 @@ export class AlumnosScreenComponent implements OnInit {
   public lista_alumnos: any[] = [];
 
   //Para la tabla
-  displayedColumns: string[] = ['matricula', 'nombre', 'apellidos', 'email', 'fecha_nacimiento', 'telefono', 'rfc', 'edad', 'ocupacion', 'editar', 'eliminar'];
+  displayedColumns: string[] = ['id_alumno', 'nombre', 'apellidos', 'email', 'fecha_nacimiento', 'telefono', 'rfc', 'edad', 'ocupacion', 'editar', 'eliminar'];
   dataSource = new MatTableDataSource<DatosUsuario>(this.lista_alumnos as DatosUsuario[]);
 
   @ViewChild(MatPaginator, { static: false }) paginator!: MatPaginator;
@@ -32,7 +32,7 @@ export class AlumnosScreenComponent implements OnInit {
       switch(property) {
         case 'nombre': return item.first_name?.toLowerCase() || '';
         case 'apellidos': return item.last_name?.toLowerCase() || '';
-        case 'matricula': return item.matricula;
+        case 'id_alumno': return item.id_alumno;
         default: return item[property];
       }
     };
@@ -40,7 +40,7 @@ export class AlumnosScreenComponent implements OnInit {
     //Configurar filtro personalizado para buscar solo por matrícula, nombre y apellidos
     this.dataSource.filterPredicate = (data: any, filter: string) => {
       const searchStr = filter.toLowerCase();
-      return data.matricula?.toString().toLowerCase().includes(searchStr) ||
+      return data.id_alumno?.toString().toLowerCase().includes(searchStr) ||
              data.first_name?.toLowerCase().includes(searchStr) ||
              data.last_name?.toLowerCase().includes(searchStr);
     };
@@ -136,7 +136,7 @@ export class AlumnosScreenComponent implements OnInit {
 //Esto va fuera de la llave que cierra la clase
 export interface DatosUsuario {
   id: number,
-  matricula: string;
+  id_alumno: string;
   first_name: string;
   last_name: string;
   email: string;

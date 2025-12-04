@@ -25,7 +25,7 @@ export class AlumnosService {
   public esquemaAlumno(){
     return {
       'rol':'',
-      'matricula': '',
+      'id_alumno': '',
       'first_name': '',
       'last_name': '',
       'email': '',
@@ -45,8 +45,8 @@ export class AlumnosService {
     console.log("Validando alumno... ", data);
     let error: any = [];
 
-    if(!this.validatorService.required(data["matricula"])){
-      error["matricula"] = this.errorService.required;
+    if(!this.validatorService.required(data["id_alumno"])){
+      error["id_alumno"] = this.errorService.required;
     }
 
     if(!this.validatorService.required(data["first_name"])){

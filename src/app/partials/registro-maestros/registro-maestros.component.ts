@@ -37,16 +37,16 @@ export class RegistroMaestrosComponent implements OnInit {
   ];
 
   public materias:any[] = [
-    {value: '1', nombre: 'Aplicaciones Web'},
-    {value: '2', nombre: 'Programación 1'},
-    {value: '3', nombre: 'Bases de datos'},
-    {value: '4', nombre: 'Tecnologías Web'},
-    {value: '5', nombre: 'Minería de datos'},
-    {value: '6', nombre: 'Desarrollo móvil'},
-    {value: '7', nombre: 'Estructuras de datos'},
-    {value: '8', nombre: 'Administración de redes'},
-    {value: '9', nombre: 'Ingeniería de Software'},
-    {value: '10', nombre: 'Administración de S.O.'},
+    { value: '1', nombre: 'Aplicaciones web' },
+    { value: '2', nombre: 'Programacion 1' },
+    { value: '3', nombre: 'Bases de datos' },
+    { value: '4', nombre: 'Tecnologias Web' },
+    { value: '5', nombre: 'Mineria de datos' },
+    { value: '6', nombre: 'Desarrollo de movil' },
+    { value: '7', nombre: 'Estructuras de datos' },
+    { value: '8', nombre: 'Administracion de redes' },
+    { value: '9', nombre: 'Ingenieria de software' },
+    { value: '10', nombre: 'Administracion de sistemas operativos' },
   ];
 
   constructor(
